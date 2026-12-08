@@ -105,7 +105,7 @@
   p{font-size:16.5px;line-height:1.65;font-weight:500;color:var(--fg-2);text-shadow:0 0 14px rgba(255,255,255,.95);margin-top:18px;max-width:46ch}
   p+p{margin-top:12px}
   .lite{font-weight:400;font-style:italic;font-size:15.5px}
-  .about-grid p.lite-i{font-size:15.5px;font-style:italic}
+  .lite-i{font-size:15.5px;font-style:italic}
   .center p{margin-left:auto;margin-right:auto}
   .mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em;margin-bottom:-.06em}
   .mask>span{display:inline-block;will-change:transform}
@@ -206,9 +206,9 @@
   .cform-status a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
   footer{position:relative;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px var(--edge);
-    font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3);background:linear-gradient(0deg,#fff 30%,rgba(255,255,255,0))}
+    font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--grad)}
   footer nav{display:flex;gap:24px;flex-wrap:wrap}
-  footer a:hover{color:var(--fg)}
+  footer a:hover{color:rgba(255,255,255,.72)}
   .progress{position:fixed;left:0;bottom:0;height:2px;width:100%;background:var(--grad);transform-origin:left;transform:scaleX(0);z-index:60}
 
   /* pre-animation */
@@ -395,7 +395,7 @@
       <div class="split-col">
       <h3 class="one-line" data-split>Bird Diverter Installation</h3>
       <div class="sub" data-reveal>Drone-Assisted Bird Diverter Installation</div>
-      <p data-reveal>Installing bird diverters across transmission line corridors can involve challenging heights, difficult access and personnel exposure to working-at-height risks.</p>
+      <p class="lite-i" data-reveal>Installing bird diverters across transmission line corridors can involve challenging heights, difficult access and personnel exposure to working-at-height risks.</p>
       <p data-reveal>AEROWYRE enables drone-assisted installation of bird diverters along power transmission corridors.</p>
       </div>
       <div class="split-col split-right">
