@@ -8,7 +8,7 @@
 <meta name="description" content="Drone-powered solutions for material movement, conductor stringing and bird diverter installation across challenging transmission-line environments.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
   :root{
@@ -104,6 +104,7 @@
   .sub{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-2);margin-top:14px}
   p{font-size:16.5px;line-height:1.65;font-weight:500;color:var(--fg-2);text-shadow:0 0 14px rgba(255,255,255,.95);margin-top:18px;max-width:46ch}
   p+p{margin-top:12px}
+  .lite{font-weight:400;font-style:italic;font-size:15.5px}
   .center p{margin-left:auto;margin-right:auto}
   .mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em;margin-bottom:-.06em}
   .mask>span{display:inline-block;will-change:transform}
@@ -127,7 +128,7 @@
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;max-width:800px;margin-top:40px}
   .about-grid p{margin:0;max-width:none;padding-top:16px;border-top:1px solid rgba(11,21,48,.3);text-shadow:0 0 18px rgba(255,255,255,.95)}
   h2.two-line{font-size:clamp(26px,2.75vw,42px)}
-  #contact h2.two-line{font-size:clamp(24px,2.2vw,29px)}
+  #contact h2.two-line{font-size:clamp(21px,2vw,26px)}
   .two-line .line{display:block;white-space:nowrap}
   .hero-row{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:40px}
   .hero-row .btns{margin-top:0}
@@ -155,6 +156,7 @@
   .why-item{border-top:1px solid rgba(11,21,48,.4);padding-top:20px}
   .why-item .no{font-size:12.5px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
   .why-item h3{font-size:20px;margin-top:12px;letter-spacing:.02em}
+  @media (min-width:1181px) and (max-width:1399px){.why-item h3{font-size:clamp(16.5px,1.6vw - 2.6px,20px)}}
   .why-item p{font-size:15.5px;margin-top:10px}
 
   /* powered */
@@ -226,7 +228,7 @@
   @media (max-width:900px){
     .hero h1 .line,.two-line .line{white-space:normal;display:inline}
     .hero h1{font-size:clamp(26px,5vw,40px)}
-    h2.two-line,#contact h2.two-line{font-size:clamp(24px,4.4vw,34px)}
+    h2.two-line{font-size:clamp(24px,4.4vw,34px)}
     .hero-row{flex-direction:column;align-items:flex-start;gap:28px;margin-top:22px}
   }
   @media (max-height:520px) and (orientation:landscape){
@@ -319,8 +321,8 @@
       <div class="hero-row">
       <p class="hero-desc" data-reveal>Drone-powered solutions for material movement, conductor stringing and bird diverter installation across challenging transmission-line environments.</p>
       <div class="btns" data-reveal>
-        <a href="#contact" class="btn btn-solid" data-magnetic>Let's Discuss Your Requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
-        <a href="https://himalayan-haulers-new-look.vercel.app/products/logistics-drones" class="btn" data-magnetic>Explore Our Products <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        <a href="#contact" class="btn btn-solid" data-magnetic>Connect with us to discuss your requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        
       </div>
       </div>
     </div></div>
@@ -334,8 +336,8 @@
       <h2 class="two-line" data-split><span class="line">A New Approach to</span> <span class="line">Power Transmission Infrastructure</span></h2>
       <div class="about-grid">
         <p data-reveal>Power transmission projects often involve difficult terrain, remote locations, complex logistics and demanding installation requirements.</p>
-        <p data-reveal>AEROWYRE, powered by Himalayan Haulers, brings drone-based aerial operations to these challenges.</p>
-        <p data-reveal>Launched in October 2026, AEROWYRE works with transmission utilities and EPC contractors to support material movement, conductor stringing and bird diverter installation through specialised drone operations.</p>
+        <p data-reveal>AEROWYRE, powered by Himalayan Haulers utilizes specialised drones to address these challenges.</p>
+        <p data-reveal>AEROWYRE works with transmission utilities and EPC contractors to support material movement, conductor stringing and bird diverter installation through specialised drone operations.</p>
         <p data-reveal>Our focus is to make challenging transmission-line activities more accessible, efficient and safer to execute.</p>
       </div>
     </div></div>
@@ -346,7 +348,7 @@
       <div class="split-col">
       <h3 class="one-line" data-split>AEROWYRE Lift</h3>
       <div class="sub" data-reveal>Aerial Material Movement to Hard-to-Reach Sites</div>
-      <p data-reveal>Moving tower components, aggregates and essential project materials across difficult terrain can create significant logistical challenges.</p>
+      <p class="lite" data-reveal>Moving tower components, aggregates and essential project materials across difficult terrain can create significant logistical challenges.</p>
       <p data-reveal>AEROWYRE Lift uses heavy-lift drones to transport materials from roadheads to remote project sites, supporting infrastructure development where conventional ground access is difficult.</p>
       </div>
       <div class="split-col split-right">
@@ -357,10 +359,10 @@
         <li data-reveal>Supports material movement across remote and challenging project locations.</li>
       </ul>
       <div class="stat" data-reveal>
-        <div class="n"><span data-count="6">6</span>–<span data-count="8">8</span><small>Ton / DAY</small></div>
+        <div class="n"><span data-count="6">6</span>–<span data-count="8">8</span><small>Tons / DAY</small></div>
         <p>A squadron of three drones can typically move between 6–8 tons of material per day.</p>
       </div>
-      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="AEROWYRE Lift">Let's Discuss Your Requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="AEROWYRE Lift"> Get in Touch <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
       </div>
     </article></div>
   </section>
@@ -377,12 +379,12 @@
       <div class="k-title" data-reveal>Key Advantages</div>
       <ul class="list">
         <li data-reveal>Reduces dependence on cranes and helicopters.</li>
-        <li data-reveal>Minimises disturbance to the Right of Way (ROW).</li>
+        <li data-reveal>Minimises disturbance to the ROW.</li>
         <li data-reveal>Offers faster execution compared with manual alternatives.</li>
-        <li data-reveal>Reduces labour requirements.</li>
+        <li data-reveal>At a fraction of the cost of conventional helicopter-based solutions.</li>
         <li data-reveal>Helps limit crop damage and land disturbance along transmission corridors.</li>
       </ul>
-      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="AEROWYRE String">Let's Discuss Your Requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="AEROWYRE String"> Get in Touch <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
       </div>
     </article></div>
   </section>
@@ -392,17 +394,17 @@
       <div class="split-col">
       <h3 class="one-line" data-split>Bird Diverter Installation</h3>
       <div class="sub" data-reveal>Drone-Assisted Bird Diverter Installation</div>
-      <p data-reveal>Installing bird diverters across transmission lines can involve challenging heights, difficult access and personnel exposure to working-at-height risks.</p>
+      <p data-reveal>Installing bird diverters across transmission line corridors can involve challenging heights, difficult access and personnel exposure to working-at-height risks.</p>
       <p data-reveal>AEROWYRE enables drone-assisted installation of bird diverters along power transmission corridors.</p>
       </div>
       <div class="split-col split-right">
       <div class="k-title" data-reveal>Key Advantages</div>
       <ul class="list">
-        <li data-reveal>Supports bird collision mitigation along transmission corridors.</li>
+        <li data-reveal>Supports bird collision mitigation along transmission line corridors.</li>
         <li data-reveal>Enables installation across difficult-to-access heights.</li>
         <li data-reveal>Minimises personnel exposure to working-at-height risks.</li>
       </ul>
-      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="Bird Diverter Installation">Lets discuss your requirements <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+      <div class="btns" data-reveal><a class="btn" data-magnetic href="#contact" data-service="Bird Diverter Installation">Get in Touch <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
       </div>
     </article></div>
   </section>
@@ -416,10 +418,11 @@
         <p data-reveal>AEROWYRE offers a drone-based alternative to conventional approaches, helping project teams address logistical, operational and site-access challenges.</p>
       </div>
       <div class="why-grid">
-        <div class="why-item" data-reveal="card"><span class="no">01</span><h3>Reduced Crop Damage</h3><p>Drone-based operations can reduce the movement of heavy machinery through agricultural fields, helping limit disturbance to standing crops.</p></div>
-        <div class="why-item" data-reveal="card"><span class="no">02</span><h3>Enhanced Operational Safety</h3><p>Reduces personnel exposure to high-risk activities, difficult terrain and certain working-at-height requirements.</p></div>
-        <div class="why-item" data-reveal="card"><span class="no">03</span><h3>Lower Operational Costs</h3><p>Reduced dependence on large workforces, heavy machinery and extensive logistics can help lower operational expenditure.</p></div>
-        <div class="why-item" data-reveal="card"><span class="no">04</span><h3>Minimized ROW Challenges</h3><p>Reduced requirements for tree cutting and land clearing can help limit land disturbance and improve stakeholder relations.</p></div>
+        <div class="why-item" data-reveal="card"><h3>Faster & Efficient<br>Execution</h3><p>Drone-based deployment across transmission spans reduces manual setup between towers and helps accelerate conductor-stringing operations.</p></div>
+        <div class="why-item" data-reveal="card"><h3>Lower Operational<br>Costs</h3><p>Reduced dependence on large workforces, heavy machinery and extensive logistics can help lower operational expenditure.</p></div>
+        <div class="why-item" data-reveal="card"><h3>Minimized ROW<br>Challenges</h3><p>Reduced requirements for tree cutting and land clearing can help limit land disturbance and improve stakeholder relations.</p></div>
+        <div class="why-item" data-reveal="card"><h3>Enhanced<br>Operational Safety</h3><p>Reduces personnel exposure to high-risk activities, difficult terrain and certain working-at-height requirements.</p></div>
+     
       </div>
     </div>
   </section>
@@ -431,11 +434,11 @@
       <div class="pow-head"><img class="hh-logo" src="./image.png" alt="Himalayan Haulers" width="923" height="180" data-reveal></div>
       <div class="split-grid pow-grid">
         <div class="split-col">
-          <p data-reveal>AEROWYRE is powered by Himalayan Haulers, a drone company with over 100 man-years of combined experience in drone design, development, manufacturing and operations.</p>
-          <p data-reveal>With capabilities spanning heavy-lift logistics drones, specialised aerial operations and multi-sector applications, Himalayan Haulers brings its drone expertise to the evolving needs of power transmission infrastructure.</p>
+          <p data-reveal>Himalayan Haulers has 100+ man-years of core experience in designing, developing, manufacturing and operating drones. ​</p>
+          <p data-reveal> ​We serve diverse sectors, including defence forces, power transmission, oil & gas, mining, steel, offshore and renewable energy. With a focus on engineering, operational reliability and practical innovation, we aim to make infrastructure operations safer, more efficient and more accessible through drones.​</p>
         </div>
         <div class="split-col split-right">
-          <div class="big" data-reveal><div class="n"><span data-count="100">100</span>+</div><div class="l">Man-years of combined experience</div></div>
+          <div class="big" data-reveal><div class="n"><span data-count="100">100</span>+</div><div class="l">Years of core experience</div></div>
           <div class="k-title" data-reveal>Our Presence</div>
           <div class="cities" data-reveal><span>Bengaluru</span><span>Tirupati</span><span>Leh</span><span>Noida</span><span>Mumbai</span><span>Guwahati</span></div>
         </div>
@@ -447,10 +450,10 @@
   <section class="final split" id="contact" data-section="contact">
     <div class="wrap"><div class="split-grid">
       <div class="split-col">
-        <h2 class="two-line" data-split><span class="line">Have a Transmission-Line</span> <span class="line">Project to Execute?</span></h2>
+        <h2 class="two-line" data-split><span class="line">Connect with us to discuss</span> <span class="line">how we can execute your <br> project.</span></h2>
         <p data-reveal>Whether it involves material movement, conductor stringing or bird diverter installation, let's explore how AEROWYRE can support your project.</p>
         <div class="contact">
-          <div data-reveal><span class="k">Email</span><a href="mailto:arjun@himalayanhaulers.com">arjun@himalayanhaulers.com</a><a href="mailto:sales@himalayanhaulers.com">sales@himalayanhaulers.com</a></div>
+          <div data-reveal><span class="k">Email</span><a href="mailto:sales@himalayanhaulers.com">sales@himalayanhaulers.com</a><a href="mailto:arjun@himalayanhaulers.com">arjun@himalayanhaulers.com</a></div>
           <div data-reveal><span class="k">Phone</span><a href="tel:+919148767910">+91 91487 67910</a><a href="tel:+917899801210">+91 78998 01210</a></div>
         </div>
       </div>
@@ -467,7 +470,7 @@
           <div class="field full" data-reveal><label for="cf-service">Service</label><div class="sel"><select id="cf-service" name="service"><option value="">Select a service</option><option>AEROWYRE Lift</option><option>AEROWYRE String</option><option>Bird Diverter Installation</option><option>Other</option></select></div></div>
           <div class="field full" data-reveal><label for="cf-message">Message <b>*</b></label><textarea id="cf-message" name="message" rows="4" required data-lenis-prevent placeholder="Project location, scope and timeline"></textarea></div>
           <div class="cform-foot" data-reveal>
-            <button type="submit" class="btn btn-solid" data-magnetic><span class="bt">Discuss Your Project</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button>
+            <button type="submit" class="btn btn-solid" data-magnetic><span class="bt">Lets Connect</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button>
             <p class="cform-status" id="cfStatus" role="status" aria-live="polite"></p>
           </div>
         </form>
